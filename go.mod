@@ -3,7 +3,7 @@ module github.com/MonalFinbox/redash-mcp
 go 1.25.0
 
 require (
-	github.com/google/jsonschema-go v0.4.3
+	github.com/google/jsonschema-go v0.4.4
 	github.com/modelcontextprotocol/go-sdk v1.8.0
 )
 
